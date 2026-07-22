@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "lot": "001",
+    "name": "Smoked Maldon Salt",
+    "category": "Pantry",
+    "price": 12.5,
+    "unit": "120g tin",
+    "stock": 34,
+    "description": "Slow-smoked over applewood for two days, this flaked salt finishes roasted vegetables, cured meats, and caramel alike.",
+    "origin": "Essex, UK",
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800&q=80"
+  },
+  {
+    "id": "2",
+    "lot": "002",
+    "name": "Single-Origin Honey",
+    "category": "Pantry",
+    "price": 18.0,
+    "unit": "340g jar",
+    "stock": 21,
+    "description": "Raw wildflower honey harvested from a single hillside apiary, bottled unfiltered so the pollen stays intact.",
+    "origin": "Piedmont, Italy",
+    "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=800&q=80"
+  },
+  {
+    "id": "3",
+    "lot": "003",
+    "name": "Cast Iron Skillet, 10\"",
+    "category": "Kitchen",
+    "price": 64.0,
+    "unit": "each",
+    "stock": 12,
+    "description": "Pre-seasoned in small batches and finished with a hand-sanded cooking surface for an even, glassy release.",
+    "origin": "Tennessee, USA",
+    "image": "https://images.unsplash.com/photo-1584990347449-a75d02a34f38?w=800&q=80"
+  },
+  {
+    "id": "4",
+    "lot": "004",
+    "name": "Linen Kitchen Towels (Set of 3)",
+    "category": "Home",
+    "price": 38.0,
+    "unit": "set of 3",
+    "stock": 40,
+    "description": "Stonewashed European flax linen, woven heavier at the border so it wears in rather than out.",
+    "origin": "Normandy, France",
+    "image": "https://images.unsplash.com/photo-1600166898405-da9535204843?w=800&q=80"
+  },
+  {
+    "id": "5",
+    "lot": "005",
+    "name": "Aged Sherry Vinegar",
+    "category": "Pantry",
+    "price": 22.0,
+    "unit": "500ml bottle",
+    "stock": 18,
+    "description": "Barrel-aged twelve years using the solera method, dark and tangy with a faint note of walnut.",
+    "origin": "Jerez, Spain",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=800&q=80"
+  },
+  {
+    "id": "6",
+    "lot": "006",
+    "name": "Hand-Thrown Stoneware Bowl",
+    "category": "Kitchen",
+    "price": 46.0,
+    "unit": "each",
+    "stock": 15,
+    "description": "Each bowl is thrown, trimmed, and glazed by hand, so the weight and glaze pooling vary piece to piece.",
+    "origin": "Oaxaca, Mexico",
+    "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=800&q=80"
+  },
+  {
+    "id": "7",
+    "lot": "007",
+    "name": "Dark Roast Coffee Beans",
+    "category": "Pantry",
+    "price": 16.5,
+    "unit": "340g bag",
+    "stock": 50,
+    "description": "A low-acid blend roasted a day before it ships, with notes of dark chocolate and toasted hazelnut.",
+    "origin": "Huila, Colombia",
+    "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=800&q=80"
+  },
+  {
+    "id": "8",
+    "lot": "008",
+    "name": "Beeswax Food Wraps (Set of 4)",
+    "category": "Home",
+    "price": 24.0,
+    "unit": "set of 4",
+    "stock": 27,
+    "description": "Organic cotton coated in beeswax, tree resin, and jojoba oil; a reusable stand-in for plastic wrap.",
+    "origin": "Vermont, USA",
+    "image": "https://images.unsplash.com/photo-1610824352934-c10d87b700cc?w=800&q=80"
+  },
+  {
+    "id": "9",
+    "lot": "009",
+    "name": "Olive Wood Cutting Board",
+    "category": "Kitchen",
+    "price": 52.0,
+    "unit": "each",
+    "stock": 19,
+    "description": "Cut from reclaimed olive trees no longer bearing fruit, so no two boards share the same grain pattern.",
+    "origin": "Fes, Morocco",
+    "image": "https://images.unsplash.com/photo-1594999166928-ac5e1a4e6ec8?w=800&q=80"
+  }
+]
